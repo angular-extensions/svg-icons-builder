@@ -1,6 +1,6 @@
 {
   "$schema": "http://json-schema.org/schema",
-  "id": "SVGIconsBuilderGenerateIconLib",
+  "$id": "SVGIconsBuilderGenerateIconLib",
   "title": "Angular Icon library options Schema",
   "type": "object",
   "description": "Creates a new icon library module in the given or default project.",
